@@ -1,0 +1,6 @@
+{
+  "name": "Personalized Birthday Invite",
+  "description": "Create and share personalized birthday invitations with custom names.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
